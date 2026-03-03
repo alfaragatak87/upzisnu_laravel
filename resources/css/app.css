@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .public-container {
+        @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .public-header {
+        @apply sticky top-0 z-50 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur;
+    }
+
+    .public-nav-link {
+        @apply rounded-md px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 hover:text-slate-900;
+    }
+
+    .public-nav-link.active {
+        @apply bg-slate-900 text-white hover:bg-slate-900 hover:text-white;
+    }
+
+    .public-btn-soft {
+        @apply inline-flex items-center justify-center rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-100;
+    }
+
+    .public-btn-primary {
+        @apply inline-flex items-center justify-center rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-slate-800;
+    }
+
+    .public-btn-outline {
+        @apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-50;
+    }
+
+    .public-chip {
+        @apply inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 transition hover:border-emerald-200 hover:bg-emerald-50 hover:text-emerald-800;
+    }
+
+    .admin-page {
+        @apply mx-auto max-w-7xl space-y-6 sm:px-6 lg:px-8;
+    }
+
+    .admin-surface {
+        @apply rounded-2xl border border-slate-200/80 bg-white/95 shadow-sm backdrop-blur;
+    }
+
+    .admin-section {
+        @apply rounded-2xl border border-slate-200/80 bg-white shadow-sm;
+    }
+
+    .admin-section-head {
+        @apply border-b border-slate-100 px-6 py-4;
+    }
+
+    .admin-section-body {
+        @apply p-6;
+    }
+
+    .admin-tabs {
+        @apply flex flex-wrap gap-2;
+    }
+
+    .admin-tab {
+        @apply inline-flex items-center rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-medium text-slate-600 transition hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900;
+    }
+
+    .admin-tab.active {
+        @apply border-slate-900 bg-slate-900 text-white hover:border-slate-900 hover:bg-slate-900 hover:text-white;
+    }
+
+    .admin-btn-primary {
+        @apply inline-flex items-center justify-center rounded-lg border border-slate-900 bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-slate-800;
+    }
+
+    .admin-btn-soft {
+        @apply inline-flex items-center justify-center rounded-lg border border-indigo-200 bg-indigo-50 px-4 py-2 text-sm font-semibold text-indigo-700 transition hover:bg-indigo-100;
+    }
+
+    .admin-btn-danger {
+        @apply inline-flex items-center justify-center rounded-lg border border-rose-200 px-3 py-1.5 text-sm font-medium text-rose-700 transition hover:bg-rose-50;
+    }
+
+    .admin-alert-ok {
+        @apply rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700;
+    }
+
+    .admin-alert-err {
+        @apply rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-700;
+    }
+
+    .admin-table-wrap {
+        @apply overflow-x-auto rounded-2xl border border-slate-200/80 bg-white shadow-sm;
+    }
+
+    .admin-table {
+        @apply min-w-full text-sm leading-6;
+    }
+
+    .admin-table thead tr {
+        @apply border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wide text-slate-500;
+    }
+
+    .admin-table th {
+        @apply px-3 py-2 text-left;
+    }
+
+    .admin-table td {
+        @apply px-3 py-3;
+    }
+}
